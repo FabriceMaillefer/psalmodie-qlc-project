@@ -17,11 +17,13 @@
    </Universe>
    <Universe Name="USB (Salle)" ID="1">
     <Output Plugin="DMX USB" Name="DMX USB PRO - DMX Output 1 - (S/N: EN507410)" UID="" Line="0">
-     <PluginParameters UniverseChannels="3"/>
+     <PluginParameters UniverseChannels="15"/>
     </Output>
    </Universe>
    <Universe Name="MIDI Input" ID="2">
-    <Input Plugin="MIDI" Name="X-TOUCH COMPACT" UID="USB\VID_1397:PID_00B2:MI_00\A:1D5558B0:0:0000" Line="0"/>
+    <Input Plugin="MIDI" Name="X-TOUCH COMPACT" UID="USB\VID_1397:PID_00B2:MI_00\A:1D5558B0:0:0000" Line="0">
+     <PluginParameters MIDISendNoteOff="false"/>
+    </Input>
     <Feedback Plugin="MIDI" Name="X-TOUCH COMPACT" UID="USB\VID_1397:PID_00B2:MI_00\A:1D5558B0:0:0000" Line="1"/>
    </Universe>
   </InputOutputMap>
@@ -169,10 +171,70 @@
    <Manufacturer>Generic</Manufacturer>
    <Model>Generic</Model>
    <Mode>1 Channel</Mode>
+   <ID>14</ID>
+   <Name>Jardin</Name>
+   <Universe>1</Universe>
+   <Address>3</Address>
+   <Channels>1</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Generic</Manufacturer>
+   <Model>Generic</Model>
+   <Mode>1 Channel</Mode>
+   <ID>15</ID>
+   <Name>Cour</Name>
+   <Universe>1</Universe>
+   <Address>4</Address>
+   <Channels>1</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Generic</Manufacturer>
+   <Model>Generic</Model>
+   <Mode>1 Channel</Mode>
+   <ID>16</ID>
+   <Name>Top Instru 1</Name>
+   <Universe>1</Universe>
+   <Address>5</Address>
+   <Channels>1</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Generic</Manufacturer>
+   <Model>Generic</Model>
+   <Mode>1 Channel</Mode>
+   <ID>17</ID>
+   <Name>Top Instru 2</Name>
+   <Universe>1</Universe>
+   <Address>6</Address>
+   <Channels>1</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Generic</Manufacturer>
+   <Model>Generic</Model>
+   <Mode>1 Channel</Mode>
+   <ID>18</ID>
+   <Name>Top Chorale 1</Name>
+   <Universe>1</Universe>
+   <Address>7</Address>
+   <Channels>1</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Generic</Manufacturer>
+   <Model>Generic</Model>
+   <Mode>1 Channel</Mode>
+   <ID>19</ID>
+   <Name>Top Chorale 2</Name>
+   <Universe>1</Universe>
+   <Address>8</Address>
+   <Channels>1</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Generic</Manufacturer>
+   <Model>Generic</Model>
+   <Mode>1 Channel</Mode>
    <ID>20</ID>
    <Name>Face Chorale (x4)</Name>
    <Universe>1</Universe>
-   <Address>0</Address>
+   <Address>2</Address>
    <Channels>1</Channels>
   </Fixture>
   <Fixture>
@@ -181,8 +243,8 @@
    <Mode>1 Channel</Mode>
    <ID>21</ID>
    <Name>Face Discours (x2)</Name>
-   <Address>1</Address>
    <Universe>1</Universe>
+   <Address>1</Address>
    <Channels>1</Channels>
   </Fixture>
   <Fixture>
@@ -191,10 +253,88 @@
    <Mode>1 Channel</Mode>
    <ID>22</ID>
    <Name>Face Instru (x2)</Name>
-   <Address>2</Address>
    <Universe>1</Universe>
+   <Address>0</Address>
    <Channels>1</Channels>
   </Fixture>
+  <Fixture>
+   <Manufacturer>Generic</Manufacturer>
+   <Model>Generic</Model>
+   <Mode>1 Channel</Mode>
+   <ID>23</ID>
+   <Name>Top Instru 3</Name>
+   <Universe>1</Universe>
+   <Address>9</Address>
+   <Channels>1</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Generic</Manufacturer>
+   <Model>Generic</Model>
+   <Mode>1 Channel</Mode>
+   <ID>24</ID>
+   <Name>Top Instru 4</Name>
+   <Universe>1</Universe>
+   <Address>10</Address>
+   <Channels>1</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Generic</Manufacturer>
+   <Model>Generic</Model>
+   <Mode>1 Channel</Mode>
+   <ID>25</ID>
+   <Name>Top Chorale 3</Name>
+   <Universe>1</Universe>
+   <Address>11</Address>
+   <Channels>1</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Generic</Manufacturer>
+   <Model>Generic</Model>
+   <Mode>1 Channel</Mode>
+   <ID>26</ID>
+   <Name>Top Chorale 4</Name>
+   <Universe>1</Universe>
+   <Address>12</Address>
+   <Channels>1</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Generic</Manufacturer>
+   <Model>Generic</Model>
+   <Mode>1 Channel</Mode>
+   <ID>27</ID>
+   <Name>Jardin Cote</Name>
+   <Universe>1</Universe>
+   <Address>13</Address>
+   <Channels>1</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Generic</Manufacturer>
+   <Model>Generic</Model>
+   <Mode>1 Channel</Mode>
+   <ID>28</ID>
+   <Name>Cour Cote</Name>
+   <Universe>1</Universe>
+   <Address>14</Address>
+   <Channels>1</Channels>
+  </Fixture>
+  <FixtureGroup ID="0">
+   <Name>Top Chorale</Name>
+   <Size X="5" Y="1"/>
+   <Head X="0" Y="0" Fixture="18">0</Head>
+   <Head X="1" Y="0" Fixture="19">0</Head>
+   <Head X="2" Y="0" Fixture="25">0</Head>
+   <Head X="3" Y="0" Fixture="26">0</Head>
+   <Head X="4" Y="0" Fixture="27">0</Head>
+  </FixtureGroup>
+  <FixtureGroup ID="1">
+   <Name>Top Instru</Name>
+   <Size X="5" Y="1"/>
+   <Head X="0" Y="0" Fixture="16">0</Head>
+   <Head X="1" Y="0" Fixture="17">0</Head>
+   <Head X="2" Y="0" Fixture="23">0</Head>
+   <Head X="3" Y="0" Fixture="24">0</Head>
+   <Head X="4" Y="0" Fixture="28">0</Head>
+  </FixtureGroup>
   <FixtureGroup ID="2">
    <Name>FACE - Instru</Name>
    <Size X="1" Y="1"/>
@@ -231,6 +371,12 @@
    <Head X="3" Y="0" Fixture="11">0</Head>
    <Head X="4" Y="0" Fixture="12">0</Head>
    <Head X="5" Y="0" Fixture="13">0</Head>
+  </FixtureGroup>
+  <FixtureGroup ID="7">
+   <Name>Discour Cote</Name>
+   <Size X="2" Y="1"/>
+   <Head X="0" Y="0" Fixture="14">0</Head>
+   <Head X="1" Y="0" Fixture="15">0</Head>
   </FixtureGroup>
   <Palette ID="0" Type="Color" Name="Couleur Bleu" Value="#0000ff000000"/>
   <Palette ID="1" Type="Color" Name="Couleur Jaune" Value="#ffff33000000"/>
@@ -478,6 +624,11 @@
    <FixtureGroup ID="6"/>
    <Palette ID="19"/>
   </Function>
+  <Function ID="42" Type="Scene" Name="TOP - Chorale Intensité">
+   <Speed FadeIn="1000" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="0"/>
+   <Palette ID="3"/>
+  </Function>
   <Function ID="43" Type="RGBMatrix" Name="RGB - Spot - Abstract">
    <Speed FadeIn="500" FadeOut="500" Duration="500"/>
    <Direction>Forward</Direction>
@@ -500,6 +651,16 @@
    <FixtureGroup>6</FixtureGroup>
    <Property Name="orientation" Value="Horizontal"/>
   </Function>
+  <Function ID="45" Type="Scene" Name="TOP - Instru - Intensité">
+   <Speed FadeIn="1000" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="1"/>
+   <Palette ID="3"/>
+  </Function>
+  <Function ID="46" Type="Scene" Name="COTE - Discours - Intensité">
+   <Speed FadeIn="1000" FadeOut="0" Duration="0"/>
+   <FixtureGroup ID="7"/>
+   <Palette ID="3"/>
+  </Function>
   <Monitor DisplayMode="0" ShowLabels="0">
    <Font>Arial,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
    <ChannelStyle>0</ChannelStyle>
@@ -520,9 +681,21 @@
    <FxItem ID="11" XPos="4020" YPos="56.4571" ZPos="650" XRot="180"/>
    <FxItem ID="12" XPos="5260" YPos="56.4571" ZPos="650" XRot="180"/>
    <FxItem ID="13" XPos="6500" YPos="56.4571" ZPos="650" XRot="180"/>
+   <FxItem ID="14" XPos="0" YPos="0" ZPos="0"/>
+   <FxItem ID="15" XPos="0" YPos="0" ZPos="0"/>
+   <FxItem ID="16" XPos="0" YPos="0" ZPos="0"/>
+   <FxItem ID="17" XPos="0" YPos="0" ZPos="0"/>
+   <FxItem ID="18" XPos="0" YPos="0" ZPos="0"/>
+   <FxItem ID="19" XPos="0" YPos="0" ZPos="0"/>
    <FxItem ID="20" XPos="5000" YPos="2785.92" ZPos="6000"/>
    <FxItem ID="21" XPos="3100" YPos="2785.92" ZPos="6000"/>
    <FxItem ID="22" XPos="900" YPos="2785.92" ZPos="6000"/>
+   <FxItem ID="23" XPos="0" YPos="0" ZPos="0"/>
+   <FxItem ID="24" XPos="0" YPos="0" ZPos="0"/>
+   <FxItem ID="25" XPos="0" YPos="0" ZPos="0"/>
+   <FxItem ID="26" XPos="0" YPos="0" ZPos="0"/>
+   <FxItem ID="27" XPos="0" YPos="0" ZPos="0"/>
+   <FxItem ID="28" XPos="0" YPos="0" ZPos="0"/>
   </Monitor>
  </Engine>
  <VirtualConsole>
@@ -538,28 +711,27 @@
    <Collapsed>False</Collapsed>
    <Disabled>False</Disabled>
    <Frame Caption="Facades" ID="2">
-    <WindowState Visible="True" X="914" Y="167" Width="378" Height="518"/>
+    <WindowState Visible="True" X="920" Y="163" Width="511" Height="593"/>
     <AllowResize>True</AllowResize>
     <ShowHeader>True</ShowHeader>
     <ShowEnableButton>False</ShowEnableButton>
     <Collapsed>False</Collapsed>
     <Disabled>False</Disabled>
     <Slider Caption="Chorale" ID="3" WidgetStyle="Slider" InvertedAppearance="false">
-     <WindowState Visible="True" X="228" Y="30" Width="91" Height="320"/>
+     <WindowState Visible="True" X="408" Y="40" Width="81" Height="347"/>
      <Appearance>
       <ForegroundColor>4278190080</ForegroundColor>
       <BackgroundColor>4294967091</BackgroundColor>
      </Appearance>
      <Input ID="0" Universe="2" Channel="9"/>
+     <Input ID="0" Universe="2" Channel="176"/>
      <SliderMode ValueDisplayStyle="Exact">Adjust</SliderMode>
      <Level LowLimit="0" HighLimit="255" Value="0"/>
      <Adjust Attribute="0" Function="7"/>
-     <Flash>
-      <Input ID="2" Universe="2" Channel="176"/>
-     </Flash>
+     <Flash/>
     </Slider>
     <Slider Caption="Discours" ID="6" WidgetStyle="Slider" InvertedAppearance="false">
-     <WindowState Visible="True" X="45" Y="30" Width="91" Height="320"/>
+     <WindowState Visible="True" X="245" Y="40" Width="81" Height="347"/>
      <Appearance>
       <ForegroundColor>4278190080</ForegroundColor>
       <BackgroundColor>4294956697</BackgroundColor>
@@ -572,8 +744,41 @@
       <Input ID="2" Universe="2" Channel="174"/>
      </Flash>
     </Slider>
+    <Slider Caption="Top Instru" ID="8" WidgetStyle="Slider" InvertedAppearance="false">
+     <WindowState Visible="True" X="163" Y="40" Width="81" Height="347"/>
+     <Appearance>
+      <ForegroundColor>4278190080</ForegroundColor>
+      <BackgroundColor>4278229504</BackgroundColor>
+     </Appearance>
+     <Input ID="0" Universe="2" Channel="6"/>
+     <SliderMode ValueDisplayStyle="Exact">Adjust</SliderMode>
+     <Level LowLimit="0" HighLimit="255" Value="0"/>
+     <Adjust Attribute="0" Function="45"/>
+    </Slider>
+    <Slider Caption="Top Chorale" ID="9" WidgetStyle="Slider" InvertedAppearance="false">
+     <WindowState Visible="True" X="81" Y="40" Width="81" Height="347"/>
+     <Appearance>
+      <ForegroundColor>4278190080</ForegroundColor>
+      <BackgroundColor>4294967091</BackgroundColor>
+     </Appearance>
+     <Input ID="0" Universe="2" Channel="5"/>
+     <SliderMode ValueDisplayStyle="Exact">Adjust</SliderMode>
+     <Level LowLimit="0" HighLimit="255" Value="0"/>
+     <Adjust Attribute="0" Function="42"/>
+    </Slider>
+    <Slider Caption="Cote Discours" ID="10" WidgetStyle="Slider" InvertedAppearance="false">
+     <WindowState Visible="True" X="0" Y="40" Width="81" Height="347"/>
+     <Appearance>
+      <ForegroundColor>4278190080</ForegroundColor>
+      <BackgroundColor>4294951526</BackgroundColor>
+     </Appearance>
+     <Input ID="0" Universe="2" Channel="4"/>
+     <SliderMode ValueDisplayStyle="Exact">Adjust</SliderMode>
+     <Level LowLimit="0" HighLimit="255" Value="0"/>
+     <Adjust Attribute="0" Function="46"/>
+    </Slider>
     <Slider Caption="Instru" ID="21" WidgetStyle="Slider" InvertedAppearance="false">
-     <WindowState Visible="True" X="137" Y="30" Width="91" Height="320"/>
+     <WindowState Visible="True" X="327" Y="40" Width="81" Height="347"/>
      <Appearance>
       <BackgroundColor>4288322048</BackgroundColor>
      </Appearance>
