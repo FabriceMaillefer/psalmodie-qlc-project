@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE Workspace>
-<Workspace xmlns="http://www.qlcplus.org/Workspace" CurrentWindow="FIXANDFUNC">
+<Workspace xmlns="http://www.qlcplus.org/Workspace" CurrentWindow="VC">
  <Creator>
   <Name>Q Light Controller Plus</Name>
   <Version>5.3.0</Version>
@@ -11,13 +11,13 @@
    <BeatGenerator BeatType="Internal" BPM="120"/>
    <NetworkServer Type="Web" AutoStart="True"/>
    <Universe Name="Psalmo" ID="0">
-    <Output Plugin="ArtNet" Name="192.168.7.105" UID="" Line="5">
-     <PluginParameters outputIP="192.168.7.20" outputUni="1"/>
+    <Output Plugin="ArtNet" Name="192.168.1.108" UID="" Line="5">
+     <PluginParameters UniverseChannels="78" outputIP="192.168.1.20" outputUni="1"/>
     </Output>
    </Universe>
    <Universe Name="USB (Salle)" ID="1">
     <Output Plugin="DMX USB" Name="DMX USB PRO - DMX Output 1 - (S/N: EN507410)" UID="" Line="0">
-     <PluginParameters UniverseChannels="125"/>
+     <PluginParameters UniverseChannels="3"/>
     </Output>
    </Universe>
    <Universe Name="MIDI Input" ID="2">
@@ -171,7 +171,7 @@
    <Mode>1 Channel</Mode>
    <ID>20</ID>
    <Name>Face Chorale (x4)</Name>
-   <Universe>0</Universe>
+   <Universe>1</Universe>
    <Address>0</Address>
    <Channels>1</Channels>
   </Fixture>
@@ -181,8 +181,8 @@
    <Mode>1 Channel</Mode>
    <ID>21</ID>
    <Name>Face Discours (x2)</Name>
-   <Universe>0</Universe>
    <Address>1</Address>
+   <Universe>1</Universe>
    <Channels>1</Channels>
   </Fixture>
   <Fixture>
@@ -191,8 +191,8 @@
    <Mode>1 Channel</Mode>
    <ID>22</ID>
    <Name>Face Instru (x2)</Name>
-   <Universe>0</Universe>
    <Address>2</Address>
+   <Universe>1</Universe>
    <Channels>1</Channels>
   </Fixture>
   <FixtureGroup ID="2">
