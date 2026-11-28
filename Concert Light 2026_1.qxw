@@ -12,12 +12,12 @@
    <NetworkServer Type="Web" AutoStart="True"/>
    <Universe Name="Psalmo" ID="0">
     <Output Plugin="ArtNet" Name="192.168.1.108" UID="" Line="5">
-     <PluginParameters UniverseChannels="87" outputIP="192.168.1.20" outputUni="1"/>
+     <PluginParameters UniverseChannels="78" outputIP="192.168.1.20" outputUni="1"/>
     </Output>
    </Universe>
    <Universe Name="USB (Salle)" ID="1">
     <Output Plugin="DMX USB" Name="DMX USB PRO - DMX Output 1 - (S/N: EN507410)" UID="" Line="0">
-     <PluginParameters UniverseChannels="96"/>
+     <PluginParameters UniverseChannels="49"/>
     </Output>
    </Universe>
    <Universe Name="MIDI Input" ID="2">
@@ -336,6 +336,16 @@
    <Universe>1</Universe>
    <Address>40</Address>
    <Channels>9</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Generic</Manufacturer>
+   <Model>Generic</Model>
+   <Mode>1 Channel</Mode>
+   <ID>33</ID>
+   <Name>Generic Dimmer [34]</Name>
+   <Universe>1</Universe>
+   <Address>23</Address>
+   <Channels>1</Channels>
   </Fixture>
   <FixtureGroup ID="0">
    <Name>Top Chorale</Name>
@@ -720,6 +730,7 @@
    <FxItem ID="28" XPos="0" YPos="0" ZPos="0"/>
    <FxItem ID="29" XPos="2716.63" YPos="1000" ZPos="1790.35"/>
    <FxItem ID="32" XPos="0" YPos="0" ZPos="0"/>
+   <FxItem ID="33" XPos="0" YPos="0" ZPos="0"/>
   </Monitor>
  </Engine>
  <VirtualConsole>
@@ -750,7 +761,7 @@
      <Input ID="0" Universe="2" Channel="9"/>
      <Input ID="0" Universe="2" Channel="176"/>
      <SliderMode ValueDisplayStyle="Exact">Adjust</SliderMode>
-     <Level LowLimit="0" HighLimit="255" Value="156"/>
+     <Level LowLimit="0" HighLimit="255" Value="0"/>
      <Adjust Attribute="0" Function="7"/>
      <Flash/>
     </Slider>
@@ -762,7 +773,7 @@
      </Appearance>
      <Input ID="0" Universe="2" Channel="5"/>
      <SliderMode ValueDisplayStyle="Exact">Adjust</SliderMode>
-     <Level LowLimit="0" HighLimit="255" Value="0"/>
+     <Level LowLimit="0" HighLimit="255" Value="212"/>
      <Adjust Attribute="0" Function="2"/>
      <Flash>
       <Input ID="2" Universe="2" Channel="172"/>
@@ -776,7 +787,7 @@
      </Appearance>
      <Input ID="0" Universe="2" Channel="6"/>
      <SliderMode ValueDisplayStyle="Exact">Adjust</SliderMode>
-     <Level LowLimit="0" HighLimit="255" Value="138"/>
+     <Level LowLimit="0" HighLimit="255" Value="0"/>
      <Adjust Attribute="0" Function="45"/>
     </Slider>
     <Slider Caption="Top Chorale" ID="9" WidgetStyle="Slider" InvertedAppearance="false">
@@ -787,7 +798,7 @@
      </Appearance>
      <Input ID="0" Universe="2" Channel="8"/>
      <SliderMode ValueDisplayStyle="Exact">Adjust</SliderMode>
-     <Level LowLimit="0" HighLimit="255" Value="154"/>
+     <Level LowLimit="0" HighLimit="255" Value="0"/>
      <Adjust Attribute="0" Function="42"/>
     </Slider>
     <Slider Caption="Cote Discours" ID="10" WidgetStyle="Slider" InvertedAppearance="false">
@@ -798,7 +809,7 @@
      </Appearance>
      <Input ID="0" Universe="2" Channel="4"/>
      <SliderMode ValueDisplayStyle="Exact">Adjust</SliderMode>
-     <Level LowLimit="0" HighLimit="255" Value="0"/>
+     <Level LowLimit="0" HighLimit="255" Value="255"/>
      <Adjust Attribute="0" Function="46"/>
     </Slider>
     <Slider Caption="Instru" ID="21" WidgetStyle="Slider" InvertedAppearance="false">
@@ -808,7 +819,7 @@
      </Appearance>
      <Input ID="0" Universe="2" Channel="7"/>
      <SliderMode ValueDisplayStyle="Exact">Adjust</SliderMode>
-     <Level LowLimit="0" HighLimit="255" Value="154"/>
+     <Level LowLimit="0" HighLimit="255" Value="0"/>
      <Adjust Attribute="0" Function="3"/>
      <Flash>
       <Input ID="2" Universe="2" Channel="174"/>
@@ -848,7 +859,7 @@
      </Appearance>
      <Input ID="0" Universe="2" Channel="2"/>
      <SliderMode ValueDisplayStyle="Percentage">Adjust</SliderMode>
-     <Level LowLimit="0" HighLimit="255" Value="156"/>
+     <Level LowLimit="0" HighLimit="255" Value="255"/>
      <Adjust Attribute="0" Function="12"/>
      <Flash>
       <Input ID="2" Universe="2" Channel="169"/>
@@ -862,7 +873,7 @@
      </Appearance>
      <Input ID="0" Universe="2" Channel="1"/>
      <SliderMode ValueDisplayStyle="Percentage">Adjust</SliderMode>
-     <Level LowLimit="0" HighLimit="255" Value="84"/>
+     <Level LowLimit="0" HighLimit="255" Value="255"/>
      <Adjust Attribute="0" Function="1"/>
      <Flash>
       <Input ID="2" Universe="2" Channel="168"/>
@@ -1043,6 +1054,17 @@
       <Action>Toggle</Action>
      </Button>
     </SoloFrame>
+    <Slider Caption="Knob 28" ID="27" WidgetStyle="Knob" InvertedAppearance="false">
+     <WindowState Visible="True" X="736" Y="695" Width="102" Height="149"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Input ID="0" Universe="2" Channel="3"/>
+     <SliderMode ValueDisplayStyle="Exact">Level</SliderMode>
+     <Level LowLimit="0" HighLimit="255" Value="102">
+      <Channel Fixture="33">0</Channel>
+     </Level>
+    </Slider>
     <SoloFrame Caption="Couleur Spot" ID="48">
      <WindowState Visible="True" X="0" Y="30" Width="490" Height="335"/>
      <AllowResize>True</AllowResize>
