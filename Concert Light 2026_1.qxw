@@ -12,12 +12,12 @@
    <NetworkServer Type="Web" AutoStart="True"/>
    <Universe Name="Psalmo" ID="0">
     <Output Plugin="ArtNet" Name="192.168.1.108" UID="" Line="5">
-     <PluginParameters UniverseChannels="78" outputIP="192.168.1.20" outputUni="1"/>
+     <PluginParameters UniverseChannels="87" outputIP="192.168.1.20" outputUni="1"/>
     </Output>
    </Universe>
    <Universe Name="USB (Salle)" ID="1">
     <Output Plugin="DMX USB" Name="DMX USB PRO - DMX Output 1 - (S/N: EN507410)" UID="" Line="0">
-     <PluginParameters UniverseChannels="15"/>
+     <PluginParameters UniverseChannels="96"/>
     </Output>
    </Universe>
    <Universe Name="MIDI Input" ID="2">
@@ -317,20 +317,40 @@
    <Address>14</Address>
    <Channels>1</Channels>
   </Fixture>
+  <Fixture>
+   <Manufacturer>Martin</Manufacturer>
+   <Model>RUSH Par 2 RGBW Zoom</Model>
+   <Mode>9 Channel</Mode>
+   <ID>29</ID>
+   <Name>RUSH Par 2 RGBW Zoom [30]</Name>
+   <Universe>1</Universe>
+   <Address>30</Address>
+   <Channels>9</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Martin</Manufacturer>
+   <Model>RUSH Par 2 RGBW Zoom</Model>
+   <Mode>9 Channel</Mode>
+   <ID>32</ID>
+   <Name>RUSH Par 2 RGBW Zoom [33]</Name>
+   <Universe>1</Universe>
+   <Address>40</Address>
+   <Channels>9</Channels>
+  </Fixture>
   <FixtureGroup ID="0">
    <Name>Top Chorale</Name>
-   <Size X="5" Y="1"/>
+   <Size X="6" Y="1"/>
    <Head X="0" Y="0" Fixture="18">0</Head>
    <Head X="1" Y="0" Fixture="19">0</Head>
    <Head X="2" Y="0" Fixture="25">0</Head>
    <Head X="3" Y="0" Fixture="26">0</Head>
    <Head X="4" Y="0" Fixture="27">0</Head>
+   <Head X="5" Y="0" Fixture="17">0</Head>
   </FixtureGroup>
   <FixtureGroup ID="1">
    <Name>Top Instru</Name>
    <Size X="5" Y="1"/>
    <Head X="0" Y="0" Fixture="16">0</Head>
-   <Head X="1" Y="0" Fixture="17">0</Head>
    <Head X="2" Y="0" Fixture="23">0</Head>
    <Head X="3" Y="0" Fixture="24">0</Head>
    <Head X="4" Y="0" Fixture="28">0</Head>
@@ -352,7 +372,7 @@
   </FixtureGroup>
   <FixtureGroup ID="5">
    <Name>Retro - Spot</Name>
-   <Size X="8" Y="1"/>
+   <Size X="9" Y="1"/>
    <Head X="0" Y="0" Fixture="0">0</Head>
    <Head X="1" Y="0" Fixture="1">0</Head>
    <Head X="2" Y="0" Fixture="2">0</Head>
@@ -361,16 +381,18 @@
    <Head X="5" Y="0" Fixture="5">0</Head>
    <Head X="6" Y="0" Fixture="6">0</Head>
    <Head X="7" Y="0" Fixture="7">0</Head>
+   <Head X="8" Y="0" Fixture="29">0</Head>
   </FixtureGroup>
   <FixtureGroup ID="6">
    <Name>Retro - Barres</Name>
-   <Size X="6" Y="1"/>
+   <Size X="7" Y="2"/>
    <Head X="0" Y="0" Fixture="8">0</Head>
    <Head X="1" Y="0" Fixture="9">0</Head>
    <Head X="2" Y="0" Fixture="10">0</Head>
    <Head X="3" Y="0" Fixture="11">0</Head>
    <Head X="4" Y="0" Fixture="12">0</Head>
    <Head X="5" Y="0" Fixture="13">0</Head>
+   <Head X="0" Y="1" Fixture="32">0</Head>
   </FixtureGroup>
   <FixtureGroup ID="7">
    <Name>Discour Cote</Name>
@@ -696,6 +718,8 @@
    <FxItem ID="26" XPos="0" YPos="0" ZPos="0"/>
    <FxItem ID="27" XPos="0" YPos="0" ZPos="0"/>
    <FxItem ID="28" XPos="0" YPos="0" ZPos="0"/>
+   <FxItem ID="29" XPos="2716.63" YPos="1000" ZPos="1790.35"/>
+   <FxItem ID="32" XPos="0" YPos="0" ZPos="0"/>
   </Monitor>
  </Engine>
  <VirtualConsole>
@@ -704,14 +728,14 @@
     <BackgroundColor>4280558628</BackgroundColor>
     <Font>Roboto Condensed,16,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
    </Appearance>
-   <WindowState Visible="True" X="0" Y="0" Width="1400" Height="784"/>
+   <WindowState Visible="True" X="0" Y="0" Width="1385" Height="784"/>
    <AllowResize>False</AllowResize>
    <ShowHeader>False</ShowHeader>
    <ShowEnableButton>True</ShowEnableButton>
    <Collapsed>False</Collapsed>
    <Disabled>False</Disabled>
    <Frame Caption="Facades" ID="2">
-    <WindowState Visible="True" X="920" Y="163" Width="511" Height="593"/>
+    <WindowState Visible="True" X="899" Y="163" Width="490" Height="593"/>
     <AllowResize>True</AllowResize>
     <ShowHeader>True</ShowHeader>
     <ShowEnableButton>False</ShowEnableButton>
@@ -726,22 +750,22 @@
      <Input ID="0" Universe="2" Channel="9"/>
      <Input ID="0" Universe="2" Channel="176"/>
      <SliderMode ValueDisplayStyle="Exact">Adjust</SliderMode>
-     <Level LowLimit="0" HighLimit="255" Value="0"/>
+     <Level LowLimit="0" HighLimit="255" Value="156"/>
      <Adjust Attribute="0" Function="7"/>
      <Flash/>
     </Slider>
     <Slider Caption="Discours" ID="6" WidgetStyle="Slider" InvertedAppearance="false">
-     <WindowState Visible="True" X="245" Y="40" Width="81" Height="347"/>
+     <WindowState Visible="True" X="81" Y="40" Width="81" Height="347"/>
      <Appearance>
       <ForegroundColor>4278190080</ForegroundColor>
       <BackgroundColor>4294956697</BackgroundColor>
      </Appearance>
-     <Input ID="0" Universe="2" Channel="7"/>
+     <Input ID="0" Universe="2" Channel="5"/>
      <SliderMode ValueDisplayStyle="Exact">Adjust</SliderMode>
      <Level LowLimit="0" HighLimit="255" Value="0"/>
      <Adjust Attribute="0" Function="2"/>
      <Flash>
-      <Input ID="2" Universe="2" Channel="174"/>
+      <Input ID="2" Universe="2" Channel="172"/>
      </Flash>
     </Slider>
     <Slider Caption="Top Instru" ID="8" WidgetStyle="Slider" InvertedAppearance="false">
@@ -752,18 +776,18 @@
      </Appearance>
      <Input ID="0" Universe="2" Channel="6"/>
      <SliderMode ValueDisplayStyle="Exact">Adjust</SliderMode>
-     <Level LowLimit="0" HighLimit="255" Value="0"/>
+     <Level LowLimit="0" HighLimit="255" Value="138"/>
      <Adjust Attribute="0" Function="45"/>
     </Slider>
     <Slider Caption="Top Chorale" ID="9" WidgetStyle="Slider" InvertedAppearance="false">
-     <WindowState Visible="True" X="81" Y="40" Width="81" Height="347"/>
+     <WindowState Visible="True" X="327" Y="40" Width="81" Height="347"/>
      <Appearance>
       <ForegroundColor>4278190080</ForegroundColor>
       <BackgroundColor>4294967091</BackgroundColor>
      </Appearance>
-     <Input ID="0" Universe="2" Channel="5"/>
+     <Input ID="0" Universe="2" Channel="8"/>
      <SliderMode ValueDisplayStyle="Exact">Adjust</SliderMode>
-     <Level LowLimit="0" HighLimit="255" Value="0"/>
+     <Level LowLimit="0" HighLimit="255" Value="154"/>
      <Adjust Attribute="0" Function="42"/>
     </Slider>
     <Slider Caption="Cote Discours" ID="10" WidgetStyle="Slider" InvertedAppearance="false">
@@ -778,16 +802,16 @@
      <Adjust Attribute="0" Function="46"/>
     </Slider>
     <Slider Caption="Instru" ID="21" WidgetStyle="Slider" InvertedAppearance="false">
-     <WindowState Visible="True" X="327" Y="40" Width="81" Height="347"/>
+     <WindowState Visible="True" X="245" Y="40" Width="81" Height="347"/>
      <Appearance>
       <BackgroundColor>4288322048</BackgroundColor>
      </Appearance>
-     <Input ID="0" Universe="2" Channel="8"/>
+     <Input ID="0" Universe="2" Channel="7"/>
      <SliderMode ValueDisplayStyle="Exact">Adjust</SliderMode>
-     <Level LowLimit="0" HighLimit="255" Value="0"/>
+     <Level LowLimit="0" HighLimit="255" Value="154"/>
      <Adjust Attribute="0" Function="3"/>
      <Flash>
-      <Input ID="2" Universe="2" Channel="175"/>
+      <Input ID="2" Universe="2" Channel="174"/>
      </Flash>
     </Slider>
    </Frame>
@@ -810,7 +834,7 @@
     <Input ID="0" Universe="2" Channel="182"/>
    </Button>
    <Frame Caption="Retro" ID="49">
-    <WindowState Visible="True" X="15" Y="0" Width="884" Height="777"/>
+    <WindowState Visible="True" X="20" Y="0" Width="879" Height="777"/>
     <AllowResize>True</AllowResize>
     <ShowHeader>True</ShowHeader>
     <ShowEnableButton>False</ShowEnableButton>
@@ -824,7 +848,7 @@
      </Appearance>
      <Input ID="0" Universe="2" Channel="2"/>
      <SliderMode ValueDisplayStyle="Percentage">Adjust</SliderMode>
-     <Level LowLimit="0" HighLimit="255" Value="0"/>
+     <Level LowLimit="0" HighLimit="255" Value="156"/>
      <Adjust Attribute="0" Function="12"/>
      <Flash>
       <Input ID="2" Universe="2" Channel="169"/>
@@ -838,7 +862,7 @@
      </Appearance>
      <Input ID="0" Universe="2" Channel="1"/>
      <SliderMode ValueDisplayStyle="Percentage">Adjust</SliderMode>
-     <Level LowLimit="0" HighLimit="255" Value="0"/>
+     <Level LowLimit="0" HighLimit="255" Value="84"/>
      <Adjust Attribute="0" Function="1"/>
      <Flash>
       <Input ID="2" Universe="2" Channel="168"/>
