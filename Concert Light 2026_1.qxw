@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE Workspace>
-<Workspace xmlns="http://www.qlcplus.org/Workspace" CurrentWindow="VC">
+<Workspace xmlns="http://www.qlcplus.org/Workspace" CurrentWindow="FIXANDFUNC">
  <Creator>
   <Name>Q Light Controller Plus</Name>
   <Version>5.3.0</Version>
@@ -11,13 +11,13 @@
    <BeatGenerator BeatType="Internal" BPM="120"/>
    <NetworkServer Type="Web" AutoStart="True"/>
    <Universe Name="Psalmo" ID="0">
-    <Output Plugin="ArtNet" Name="192.168.1.108" UID="" Line="5">
-     <PluginParameters UniverseChannels="78" outputIP="192.168.1.20" outputUni="1"/>
+    <Output Plugin="ArtNet" Name="192.168.1.106" UID="" Line="4">
+     <PluginParameters UniverseChannels="168" outputIP="192.168.1.20" outputUni="1"/>
     </Output>
    </Universe>
    <Universe Name="USB (Salle)" ID="1">
     <Output Plugin="DMX USB" Name="DMX USB PRO - DMX Output 1 - (S/N: EN507410)" UID="" Line="0">
-     <PluginParameters UniverseChannels="49"/>
+     <PluginParameters UniverseChannels="53"/>
     </Output>
    </Universe>
    <Universe Name="MIDI Input" ID="2">
@@ -34,7 +34,7 @@
    <ID>0</ID>
    <Name>Retro Spot 1</Name>
    <Universe>0</Universe>
-   <Address>39</Address>
+   <Address>9</Address>
    <Channels>4</Channels>
   </Fixture>
   <Fixture>
@@ -44,7 +44,7 @@
    <ID>1</ID>
    <Name>Retro Spot 2</Name>
    <Universe>0</Universe>
-   <Address>44</Address>
+   <Address>14</Address>
    <Channels>4</Channels>
   </Fixture>
   <Fixture>
@@ -54,7 +54,7 @@
    <ID>2</ID>
    <Name>Retro Spot 3</Name>
    <Universe>0</Universe>
-   <Address>49</Address>
+   <Address>19</Address>
    <Channels>4</Channels>
   </Fixture>
   <Fixture>
@@ -64,7 +64,7 @@
    <ID>3</ID>
    <Name>Retro Spot 4</Name>
    <Universe>0</Universe>
-   <Address>54</Address>
+   <Address>24</Address>
    <Channels>4</Channels>
   </Fixture>
   <Fixture>
@@ -74,7 +74,7 @@
    <ID>4</ID>
    <Name>Retro Spot 5</Name>
    <Universe>0</Universe>
-   <Address>59</Address>
+   <Address>29</Address>
    <Channels>4</Channels>
   </Fixture>
   <Fixture>
@@ -84,7 +84,7 @@
    <ID>5</ID>
    <Name>Retro Spot 6</Name>
    <Universe>0</Universe>
-   <Address>64</Address>
+   <Address>34</Address>
    <Channels>4</Channels>
   </Fixture>
   <Fixture>
@@ -94,7 +94,7 @@
    <ID>6</ID>
    <Name>Retro Spot 7</Name>
    <Universe>0</Universe>
-   <Address>69</Address>
+   <Address>39</Address>
    <Channels>4</Channels>
   </Fixture>
   <Fixture>
@@ -104,98 +104,28 @@
    <ID>7</ID>
    <Name>Retro Spot 8</Name>
    <Universe>0</Universe>
-   <Address>74</Address>
+   <Address>44</Address>
    <Channels>4</Channels>
   </Fixture>
   <Fixture>
-   <Manufacturer>Chauvet</Manufacturer>
-   <Model>ColorBand Pix IP</Model>
-   <Mode>4 Channel</Mode>
+   <Manufacturer>Contest</Manufacturer>
+   <Model>irLEDFLAT-12x12SIXb</Model>
+   <Mode>8 Channel (CHC8)</Mode>
    <ID>8</ID>
-   <Name>Bar Fond 01</Name>
-   <Universe>0</Universe>
-   <Address>9</Address>
-   <Channels>4</Channels>
+   <Name>LED Top Chorale (Centre)</Name>
+   <Universe>1</Universe>
+   <Address>16</Address>
+   <Channels>8</Channels>
   </Fixture>
   <Fixture>
-   <Manufacturer>Chauvet</Manufacturer>
-   <Model>ColorBand Pix IP</Model>
-   <Mode>4 Channel</Mode>
-   <ID>9</ID>
-   <Name>Bar Fond 02</Name>
-   <Universe>0</Universe>
-   <Address>14</Address>
-   <Channels>4</Channels>
-  </Fixture>
-  <Fixture>
-   <Manufacturer>Chauvet</Manufacturer>
-   <Model>ColorBand Pix IP</Model>
-   <Mode>4 Channel</Mode>
-   <ID>10</ID>
-   <Name>Bar Fond 03</Name>
-   <Universe>0</Universe>
-   <Address>19</Address>
-   <Channels>4</Channels>
-  </Fixture>
-  <Fixture>
-   <Manufacturer>Chauvet</Manufacturer>
-   <Model>ColorBand Pix IP</Model>
-   <Mode>4 Channel</Mode>
-   <ID>11</ID>
-   <Name>Bar Fond 04</Name>
-   <Universe>0</Universe>
-   <Address>24</Address>
-   <Channels>4</Channels>
-  </Fixture>
-  <Fixture>
-   <Manufacturer>Chauvet</Manufacturer>
-   <Model>ColorBand Pix IP</Model>
-   <Mode>4 Channel</Mode>
-   <ID>12</ID>
-   <Name>Bar Fond 05</Name>
-   <Universe>0</Universe>
-   <Address>29</Address>
-   <Channels>4</Channels>
-  </Fixture>
-  <Fixture>
-   <Manufacturer>Chauvet</Manufacturer>
-   <Model>ColorBand Pix IP</Model>
-   <Mode>4 Channel</Mode>
+   <Manufacturer>Contest</Manufacturer>
+   <Model>irLEDFLAT-12x12SIXb</Model>
+   <Mode>8 Channel (CHC8)</Mode>
    <ID>13</ID>
-   <Name>Bar Fond 06</Name>
-   <Universe>0</Universe>
-   <Address>34</Address>
-   <Channels>4</Channels>
-  </Fixture>
-  <Fixture>
-   <Manufacturer>Generic</Manufacturer>
-   <Model>Generic</Model>
-   <Mode>1 Channel</Mode>
-   <ID>14</ID>
-   <Name>Jardin</Name>
+   <Name>LED Top Chorale (Bords)</Name>
    <Universe>1</Universe>
-   <Address>3</Address>
-   <Channels>1</Channels>
-  </Fixture>
-  <Fixture>
-   <Manufacturer>Generic</Manufacturer>
-   <Model>Generic</Model>
-   <Mode>1 Channel</Mode>
-   <ID>15</ID>
-   <Name>Cour</Name>
-   <Universe>1</Universe>
-   <Address>4</Address>
-   <Channels>1</Channels>
-  </Fixture>
-  <Fixture>
-   <Manufacturer>Generic</Manufacturer>
-   <Model>Generic</Model>
-   <Mode>1 Channel</Mode>
-   <ID>16</ID>
-   <Name>Top Instru 1</Name>
-   <Universe>1</Universe>
-   <Address>5</Address>
-   <Channels>1</Channels>
+   <Address>0</Address>
+   <Channels>8</Channels>
   </Fixture>
   <Fixture>
    <Manufacturer>Generic</Manufacturer>
@@ -204,28 +134,18 @@
    <ID>17</ID>
    <Name>Top Instru 2</Name>
    <Universe>1</Universe>
-   <Address>6</Address>
+   <Address>24</Address>
    <Channels>1</Channels>
   </Fixture>
   <Fixture>
-   <Manufacturer>Generic</Manufacturer>
-   <Model>Generic</Model>
-   <Mode>1 Channel</Mode>
-   <ID>18</ID>
-   <Name>Top Chorale 1</Name>
-   <Universe>1</Universe>
-   <Address>7</Address>
-   <Channels>1</Channels>
-  </Fixture>
-  <Fixture>
-   <Manufacturer>Generic</Manufacturer>
-   <Model>Generic</Model>
-   <Mode>1 Channel</Mode>
+   <Manufacturer>Showtec</Manufacturer>
+   <Model>Spectral M800 IPX</Model>
+   <Mode>AR1.D</Mode>
    <ID>19</ID>
-   <Name>Top Chorale 2</Name>
-   <Universe>1</Universe>
-   <Address>8</Address>
-   <Channels>1</Channels>
+   <Name>Spectral M800 IPX [20]</Name>
+   <Universe>0</Universe>
+   <Address>49</Address>
+   <Channels>4</Channels>
   </Fixture>
   <Fixture>
    <Manufacturer>Generic</Manufacturer>
@@ -234,7 +154,7 @@
    <ID>20</ID>
    <Name>Face Chorale (x4)</Name>
    <Universe>1</Universe>
-   <Address>2</Address>
+   <Address>26</Address>
    <Channels>1</Channels>
   </Fixture>
   <Fixture>
@@ -244,145 +164,170 @@
    <ID>21</ID>
    <Name>Face Discours (x2)</Name>
    <Universe>1</Universe>
-   <Address>1</Address>
+   <Address>25</Address>
    <Channels>1</Channels>
   </Fixture>
   <Fixture>
-   <Manufacturer>Generic</Manufacturer>
-   <Model>Generic</Model>
-   <Mode>1 Channel</Mode>
-   <ID>22</ID>
-   <Name>Face Instru (x2)</Name>
-   <Universe>1</Universe>
-   <Address>0</Address>
-   <Channels>1</Channels>
-  </Fixture>
-  <Fixture>
-   <Manufacturer>Generic</Manufacturer>
-   <Model>Generic</Model>
-   <Mode>1 Channel</Mode>
+   <Manufacturer>Showtec</Manufacturer>
+   <Model>Spectral M800 IPX</Model>
+   <Mode>AR1.D</Mode>
    <ID>23</ID>
-   <Name>Top Instru 3</Name>
-   <Universe>1</Universe>
-   <Address>9</Address>
-   <Channels>1</Channels>
+   <Name>Spectral M800 IPX [24]</Name>
+   <Universe>0</Universe>
+   <Address>54</Address>
+   <Channels>4</Channels>
   </Fixture>
   <Fixture>
-   <Manufacturer>Generic</Manufacturer>
-   <Model>Generic</Model>
-   <Mode>1 Channel</Mode>
+   <Manufacturer>Showtec</Manufacturer>
+   <Model>Spectral M800 IPX</Model>
+   <Mode>AR1.D</Mode>
    <ID>24</ID>
-   <Name>Top Instru 4</Name>
-   <Universe>1</Universe>
-   <Address>10</Address>
-   <Channels>1</Channels>
+   <Name>Spectral M800 IPX [25]</Name>
+   <Universe>0</Universe>
+   <Address>59</Address>
+   <Channels>4</Channels>
   </Fixture>
   <Fixture>
-   <Manufacturer>Generic</Manufacturer>
-   <Model>Generic</Model>
-   <Mode>1 Channel</Mode>
+   <Manufacturer>Showtec</Manufacturer>
+   <Model>Spectral M800 IPX</Model>
+   <Mode>AR1.D</Mode>
    <ID>25</ID>
-   <Name>Top Chorale 3</Name>
-   <Universe>1</Universe>
-   <Address>11</Address>
-   <Channels>1</Channels>
+   <Name>Spectral M800 IPX [26]</Name>
+   <Universe>0</Universe>
+   <Address>64</Address>
+   <Channels>4</Channels>
   </Fixture>
   <Fixture>
-   <Manufacturer>Generic</Manufacturer>
-   <Model>Generic</Model>
-   <Mode>1 Channel</Mode>
+   <Manufacturer>Contest</Manufacturer>
+   <Model>irLEDFLAT-12x12SIXb</Model>
+   <Mode>8 Channel (CHC8)</Mode>
    <ID>26</ID>
-   <Name>Top Chorale 4</Name>
+   <Name>LED Top Instru</Name>
    <Universe>1</Universe>
-   <Address>12</Address>
-   <Channels>1</Channels>
+   <Address>8</Address>
+   <Channels>8</Channels>
   </Fixture>
   <Fixture>
-   <Manufacturer>Generic</Manufacturer>
-   <Model>Generic</Model>
-   <Mode>1 Channel</Mode>
-   <ID>27</ID>
-   <Name>Jardin Cote</Name>
-   <Universe>1</Universe>
-   <Address>13</Address>
-   <Channels>1</Channels>
-  </Fixture>
-  <Fixture>
-   <Manufacturer>Generic</Manufacturer>
-   <Model>Generic</Model>
-   <Mode>1 Channel</Mode>
-   <ID>28</ID>
-   <Name>Cour Cote</Name>
-   <Universe>1</Universe>
-   <Address>14</Address>
-   <Channels>1</Channels>
-  </Fixture>
-  <Fixture>
-   <Manufacturer>Martin</Manufacturer>
-   <Model>RUSH Par 2 RGBW Zoom</Model>
+   <Manufacturer>Showtec</Manufacturer>
+   <Model>Club Par 12-4 RGBW</Model>
    <Mode>9 Channel</Mode>
    <ID>29</ID>
-   <Name>RUSH Par 2 RGBW Zoom [30]</Name>
-   <Universe>1</Universe>
-   <Address>30</Address>
+   <Name>Club Par 12-4 RGBW [30]</Name>
+   <Universe>0</Universe>
+   <Address>69</Address>
    <Channels>9</Channels>
   </Fixture>
   <Fixture>
-   <Manufacturer>Martin</Manufacturer>
-   <Model>RUSH Par 2 RGBW Zoom</Model>
+   <Manufacturer>Showtec</Manufacturer>
+   <Model>Club Par 12-4 RGBW</Model>
+   <Mode>9 Channel</Mode>
+   <ID>30</ID>
+   <Name>Club Par 12-4 RGBW [31]</Name>
+   <Universe>0</Universe>
+   <Address>79</Address>
+   <Channels>9</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Showtec</Manufacturer>
+   <Model>Club Par 12-4 RGBW</Model>
+   <Mode>9 Channel</Mode>
+   <ID>31</ID>
+   <Name>Club Par 12-4 RGBW [32]</Name>
+   <Universe>0</Universe>
+   <Address>89</Address>
+   <Channels>9</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Showtec</Manufacturer>
+   <Model>Club Par 12-4 RGBW</Model>
    <Mode>9 Channel</Mode>
    <ID>32</ID>
-   <Name>RUSH Par 2 RGBW Zoom [33]</Name>
-   <Universe>1</Universe>
-   <Address>40</Address>
+   <Name>Club Par 12-4 RGBW [33]</Name>
+   <Universe>0</Universe>
+   <Address>99</Address>
    <Channels>9</Channels>
   </Fixture>
   <Fixture>
-   <Manufacturer>Generic</Manufacturer>
-   <Model>Generic</Model>
-   <Mode>1 Channel</Mode>
+   <Manufacturer>Showtec</Manufacturer>
+   <Model>Club Par 12-4 RGBW</Model>
+   <Mode>9 Channel</Mode>
    <ID>33</ID>
-   <Name>Generic Dimmer [34]</Name>
-   <Universe>1</Universe>
-   <Address>23</Address>
-   <Channels>1</Channels>
+   <Name>Club Par 12-4 RGBW [34]</Name>
+   <Universe>0</Universe>
+   <Address>109</Address>
+   <Channels>9</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Showtec</Manufacturer>
+   <Model>Club Par 12-4 RGBW</Model>
+   <Mode>9 Channel</Mode>
+   <ID>34</ID>
+   <Name>Club Par 12-4 RGBW [35]</Name>
+   <Universe>0</Universe>
+   <Address>119</Address>
+   <Channels>9</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Showtec</Manufacturer>
+   <Model>Club Par 12-4 RGBW</Model>
+   <Mode>9 Channel</Mode>
+   <ID>35</ID>
+   <Name>Club Par 12-4 RGBW [36]</Name>
+   <Universe>0</Universe>
+   <Address>129</Address>
+   <Channels>9</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Showtec</Manufacturer>
+   <Model>Club Par 12-4 RGBW</Model>
+   <Mode>9 Channel</Mode>
+   <ID>36</ID>
+   <Name>Club Par 12-4 RGBW [37]</Name>
+   <Universe>0</Universe>
+   <Address>139</Address>
+   <Channels>9</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Showtec</Manufacturer>
+   <Model>Club Par 12-4 RGBW</Model>
+   <Mode>9 Channel</Mode>
+   <ID>37</ID>
+   <Name>Club Par 12-4 RGBW [38]</Name>
+   <Universe>0</Universe>
+   <Address>149</Address>
+   <Channels>9</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>Showtec</Manufacturer>
+   <Model>Club Par 12-4 RGBW</Model>
+   <Mode>9 Channel</Mode>
+   <ID>38</ID>
+   <Name>Club Par 12-4 RGBW [39]</Name>
+   <Universe>0</Universe>
+   <Address>159</Address>
+   <Channels>9</Channels>
   </Fixture>
   <FixtureGroup ID="0">
-   <Name>Top Chorale</Name>
-   <Size X="6" Y="1"/>
-   <Head X="0" Y="0" Fixture="18">0</Head>
-   <Head X="1" Y="0" Fixture="19">0</Head>
-   <Head X="2" Y="0" Fixture="25">0</Head>
-   <Head X="3" Y="0" Fixture="26">0</Head>
-   <Head X="4" Y="0" Fixture="27">0</Head>
-   <Head X="5" Y="0" Fixture="17">0</Head>
-  </FixtureGroup>
-  <FixtureGroup ID="1">
-   <Name>Top Instru</Name>
-   <Size X="5" Y="1"/>
-   <Head X="0" Y="0" Fixture="16">0</Head>
-   <Head X="2" Y="0" Fixture="23">0</Head>
-   <Head X="3" Y="0" Fixture="24">0</Head>
-   <Head X="4" Y="0" Fixture="28">0</Head>
-  </FixtureGroup>
-  <FixtureGroup ID="2">
-   <Name>FACE - Instru</Name>
-   <Size X="1" Y="1"/>
-   <Head X="0" Y="0" Fixture="22">0</Head>
+   <Name>Top Instrument</Name>
+   <Size X="2" Y="1"/>
+   <Head X="0" Y="0" Fixture="17">0</Head>
+   <Head X="1" Y="0" Fixture="26">0</Head>
   </FixtureGroup>
   <FixtureGroup ID="3">
    <Name>FACE - Chorale</Name>
-   <Size X="1" Y="1"/>
+   <Size X="3" Y="2"/>
    <Head X="0" Y="0" Fixture="20">0</Head>
+   <Head X="1" Y="0" Fixture="13">0</Head>
+   <Head X="0" Y="1" Fixture="8">0</Head>
   </FixtureGroup>
   <FixtureGroup ID="4">
    <Name>FACE - Discours</Name>
-   <Size X="1" Y="1"/>
+   <Size X="2" Y="2"/>
    <Head X="0" Y="0" Fixture="21">0</Head>
   </FixtureGroup>
   <FixtureGroup ID="5">
    <Name>Retro - Spot</Name>
-   <Size X="9" Y="1"/>
+   <Size X="12" Y="2"/>
    <Head X="0" Y="0" Fixture="0">0</Head>
    <Head X="1" Y="0" Fixture="1">0</Head>
    <Head X="2" Y="0" Fixture="2">0</Head>
@@ -391,24 +336,24 @@
    <Head X="5" Y="0" Fixture="5">0</Head>
    <Head X="6" Y="0" Fixture="6">0</Head>
    <Head X="7" Y="0" Fixture="7">0</Head>
-   <Head X="8" Y="0" Fixture="29">0</Head>
+   <Head X="8" Y="0" Fixture="19">0</Head>
+   <Head X="9" Y="0" Fixture="23">0</Head>
+   <Head X="10" Y="0" Fixture="24">0</Head>
+   <Head X="11" Y="0" Fixture="25">0</Head>
   </FixtureGroup>
   <FixtureGroup ID="6">
    <Name>Retro - Barres</Name>
-   <Size X="7" Y="2"/>
-   <Head X="0" Y="0" Fixture="8">0</Head>
-   <Head X="1" Y="0" Fixture="9">0</Head>
-   <Head X="2" Y="0" Fixture="10">0</Head>
-   <Head X="3" Y="0" Fixture="11">0</Head>
-   <Head X="4" Y="0" Fixture="12">0</Head>
-   <Head X="5" Y="0" Fixture="13">0</Head>
-   <Head X="0" Y="1" Fixture="32">0</Head>
-  </FixtureGroup>
-  <FixtureGroup ID="7">
-   <Name>Discour Cote</Name>
-   <Size X="2" Y="1"/>
-   <Head X="0" Y="0" Fixture="14">0</Head>
-   <Head X="1" Y="0" Fixture="15">0</Head>
+   <Size X="10" Y="1"/>
+   <Head X="0" Y="0" Fixture="29">0</Head>
+   <Head X="1" Y="0" Fixture="30">0</Head>
+   <Head X="2" Y="0" Fixture="31">0</Head>
+   <Head X="3" Y="0" Fixture="32">0</Head>
+   <Head X="4" Y="0" Fixture="33">0</Head>
+   <Head X="5" Y="0" Fixture="34">0</Head>
+   <Head X="6" Y="0" Fixture="35">0</Head>
+   <Head X="7" Y="0" Fixture="36">0</Head>
+   <Head X="8" Y="0" Fixture="37">0</Head>
+   <Head X="9" Y="0" Fixture="38">0</Head>
   </FixtureGroup>
   <Palette ID="0" Type="Color" Name="Couleur Bleu" Value="#0000ff000000"/>
   <Palette ID="1" Type="Color" Name="Couleur Jaune" Value="#ffff33000000"/>
@@ -445,6 +390,7 @@
   </Function>
   <Function ID="3" Type="Scene" Name="FACE - Instru - Intensité">
    <Speed FadeIn="1000" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="17"/>
    <FixtureGroup ID="2"/>
    <Palette ID="3"/>
   </Function>
@@ -465,7 +411,7 @@
   </Function>
   <Function ID="7" Type="Scene" Name="FACE - Chorale Intensité">
    <Speed FadeIn="1000" FadeOut="0" Duration="0"/>
-   <FixtureGroup ID="3"/>
+   <FixtureVal ID="20"/>
    <Palette ID="3"/>
   </Function>
   <Function ID="8" Type="Scene" Name="Couleur - Jaune - B" Path="Couleurs">
@@ -658,7 +604,8 @@
   </Function>
   <Function ID="42" Type="Scene" Name="TOP - Chorale Intensité">
    <Speed FadeIn="1000" FadeOut="0" Duration="0"/>
-   <FixtureGroup ID="0"/>
+   <FixtureVal ID="13"/>
+   <FixtureVal ID="8"/>
    <Palette ID="3"/>
   </Function>
   <Function ID="43" Type="RGBMatrix" Name="RGB - Spot - Abstract">
@@ -685,6 +632,7 @@
   </Function>
   <Function ID="45" Type="Scene" Name="TOP - Instru - Intensité">
    <Speed FadeIn="1000" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="26"/>
    <FixtureGroup ID="1"/>
    <Palette ID="3"/>
   </Function>
@@ -707,30 +655,26 @@
    <FxItem ID="5" XPos="4728.57" YPos="56.4571" ZPos="2800" XRot="180"/>
    <FxItem ID="6" XPos="5614.29" YPos="56.4571" ZPos="2800" XRot="180"/>
    <FxItem ID="7" XPos="6500" YPos="56.4571" ZPos="2800" XRot="180"/>
-   <FxItem ID="8" XPos="300" YPos="56.4571" ZPos="650" XRot="180"/>
-   <FxItem ID="9" XPos="1540" YPos="56.4571" ZPos="650" XRot="180"/>
-   <FxItem ID="10" XPos="2780" YPos="56.4571" ZPos="650" XRot="180"/>
-   <FxItem ID="11" XPos="4020" YPos="56.4571" ZPos="650" XRot="180"/>
-   <FxItem ID="12" XPos="5260" YPos="56.4571" ZPos="650" XRot="180"/>
-   <FxItem ID="13" XPos="6500" YPos="56.4571" ZPos="650" XRot="180"/>
-   <FxItem ID="14" XPos="0" YPos="0" ZPos="0"/>
-   <FxItem ID="15" XPos="0" YPos="0" ZPos="0"/>
-   <FxItem ID="16" XPos="0" YPos="0" ZPos="0"/>
+   <FxItem ID="8" XPos="0" YPos="0" ZPos="0"/>
+   <FxItem ID="13" XPos="0" YPos="0" ZPos="0"/>
    <FxItem ID="17" XPos="0" YPos="0" ZPos="0"/>
-   <FxItem ID="18" XPos="0" YPos="0" ZPos="0"/>
    <FxItem ID="19" XPos="0" YPos="0" ZPos="0"/>
    <FxItem ID="20" XPos="5000" YPos="2785.92" ZPos="6000"/>
    <FxItem ID="21" XPos="3100" YPos="2785.92" ZPos="6000"/>
-   <FxItem ID="22" XPos="900" YPos="2785.92" ZPos="6000"/>
    <FxItem ID="23" XPos="0" YPos="0" ZPos="0"/>
    <FxItem ID="24" XPos="0" YPos="0" ZPos="0"/>
    <FxItem ID="25" XPos="0" YPos="0" ZPos="0"/>
    <FxItem ID="26" XPos="0" YPos="0" ZPos="0"/>
-   <FxItem ID="27" XPos="0" YPos="0" ZPos="0"/>
-   <FxItem ID="28" XPos="0" YPos="0" ZPos="0"/>
-   <FxItem ID="29" XPos="2716.63" YPos="1000" ZPos="1790.35"/>
+   <FxItem ID="29" XPos="0" YPos="0" ZPos="0"/>
+   <FxItem ID="30" XPos="0" YPos="0" ZPos="0"/>
+   <FxItem ID="31" XPos="0" YPos="0" ZPos="0"/>
    <FxItem ID="32" XPos="0" YPos="0" ZPos="0"/>
    <FxItem ID="33" XPos="0" YPos="0" ZPos="0"/>
+   <FxItem ID="34" XPos="0" YPos="0" ZPos="0"/>
+   <FxItem ID="35" XPos="0" YPos="0" ZPos="0"/>
+   <FxItem ID="36" XPos="0" YPos="0" ZPos="0"/>
+   <FxItem ID="37" XPos="0" YPos="0" ZPos="0"/>
+   <FxItem ID="38" XPos="0" YPos="0" ZPos="0"/>
   </Monitor>
  </Engine>
  <VirtualConsole>
@@ -773,7 +717,7 @@
      </Appearance>
      <Input ID="0" Universe="2" Channel="5"/>
      <SliderMode ValueDisplayStyle="Exact">Adjust</SliderMode>
-     <Level LowLimit="0" HighLimit="255" Value="212"/>
+     <Level LowLimit="0" HighLimit="255" Value="0"/>
      <Adjust Attribute="0" Function="2"/>
      <Flash>
       <Input ID="2" Universe="2" Channel="172"/>
@@ -801,16 +745,19 @@
      <Level LowLimit="0" HighLimit="255" Value="0"/>
      <Adjust Attribute="0" Function="42"/>
     </Slider>
-    <Slider Caption="Cote Discours" ID="10" WidgetStyle="Slider" InvertedAppearance="false">
+    <Slider Caption="LED White" ID="10" WidgetStyle="Slider" InvertedAppearance="false">
      <WindowState Visible="True" X="0" Y="40" Width="81" Height="347"/>
      <Appearance>
       <ForegroundColor>4278190080</ForegroundColor>
       <BackgroundColor>4294951526</BackgroundColor>
      </Appearance>
      <Input ID="0" Universe="2" Channel="4"/>
-     <SliderMode ValueDisplayStyle="Exact">Adjust</SliderMode>
-     <Level LowLimit="0" HighLimit="255" Value="255"/>
-     <Adjust Attribute="0" Function="46"/>
+     <SliderMode ValueDisplayStyle="Exact">Level</SliderMode>
+     <Level LowLimit="0" HighLimit="255" Value="255">
+      <Channel Fixture="8">3</Channel>
+      <Channel Fixture="13">3</Channel>
+      <Channel Fixture="26">3</Channel>
+     </Level>
     </Slider>
     <Slider Caption="Instru" ID="21" WidgetStyle="Slider" InvertedAppearance="false">
      <WindowState Visible="True" X="245" Y="40" Width="81" Height="347"/>
@@ -824,6 +771,19 @@
      <Flash>
       <Input ID="2" Universe="2" Channel="174"/>
      </Flash>
+    </Slider>
+    <Slider Caption="Ambre" ID="27" WidgetStyle="Knob" InvertedAppearance="false">
+     <WindowState Visible="True" X="0" Y="408" Width="102" Height="149"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Input ID="0" Universe="2" Channel="13"/>
+     <SliderMode ValueDisplayStyle="Exact">Level</SliderMode>
+     <Level LowLimit="0" HighLimit="255" Value="255">
+      <Channel Fixture="8">4</Channel>
+      <Channel Fixture="13">4</Channel>
+      <Channel Fixture="26">4</Channel>
+     </Level>
     </Slider>
    </Frame>
    <Button Caption="Stop" ID="4">
@@ -859,7 +819,7 @@
      </Appearance>
      <Input ID="0" Universe="2" Channel="2"/>
      <SliderMode ValueDisplayStyle="Percentage">Adjust</SliderMode>
-     <Level LowLimit="0" HighLimit="255" Value="255"/>
+     <Level LowLimit="0" HighLimit="255" Value="0"/>
      <Adjust Attribute="0" Function="12"/>
      <Flash>
       <Input ID="2" Universe="2" Channel="169"/>
@@ -873,7 +833,7 @@
      </Appearance>
      <Input ID="0" Universe="2" Channel="1"/>
      <SliderMode ValueDisplayStyle="Percentage">Adjust</SliderMode>
-     <Level LowLimit="0" HighLimit="255" Value="255"/>
+     <Level LowLimit="0" HighLimit="255" Value="0"/>
      <Adjust Attribute="0" Function="1"/>
      <Flash>
       <Input ID="2" Universe="2" Channel="168"/>
@@ -1054,17 +1014,6 @@
       <Action>Toggle</Action>
      </Button>
     </SoloFrame>
-    <Slider Caption="Knob 28" ID="27" WidgetStyle="Knob" InvertedAppearance="false">
-     <WindowState Visible="True" X="736" Y="695" Width="102" Height="149"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Input ID="0" Universe="2" Channel="3"/>
-     <SliderMode ValueDisplayStyle="Exact">Level</SliderMode>
-     <Level LowLimit="0" HighLimit="255" Value="102">
-      <Channel Fixture="33">0</Channel>
-     </Level>
-    </Slider>
     <SoloFrame Caption="Couleur Spot" ID="48">
      <WindowState Visible="True" X="0" Y="30" Width="490" Height="335"/>
      <AllowResize>True</AllowResize>
