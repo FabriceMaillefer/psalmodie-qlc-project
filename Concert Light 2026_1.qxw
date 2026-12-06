@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE Workspace>
-<Workspace xmlns="http://www.qlcplus.org/Workspace" CurrentWindow="FIXANDFUNC">
+<Workspace xmlns="http://www.qlcplus.org/Workspace" CurrentWindow="VC">
  <Creator>
   <Name>Q Light Controller Plus</Name>
   <Version>5.3.0</Version>
@@ -17,7 +17,7 @@
    </Universe>
    <Universe Name="USB (Salle)" ID="1">
     <Output Plugin="DMX USB" Name="DMX USB PRO - DMX Output 1 - (S/N: EN507410)" UID="" Line="0">
-     <PluginParameters UniverseChannels="53"/>
+     <PluginParameters UniverseChannels="27"/>
     </Output>
    </Universe>
    <Universe Name="MIDI Input" ID="2">
@@ -751,9 +751,9 @@
       <ForegroundColor>4278190080</ForegroundColor>
       <BackgroundColor>4294951526</BackgroundColor>
      </Appearance>
-     <Input ID="0" Universe="2" Channel="4"/>
+     <Input ID="0" Universe="2" Channel="12"/>
      <SliderMode ValueDisplayStyle="Exact">Level</SliderMode>
-     <Level LowLimit="0" HighLimit="255" Value="255">
+     <Level LowLimit="0" HighLimit="255" Value="188">
       <Channel Fixture="8">3</Channel>
       <Channel Fixture="13">3</Channel>
       <Channel Fixture="26">3</Channel>
@@ -779,7 +779,7 @@
      </Appearance>
      <Input ID="0" Universe="2" Channel="13"/>
      <SliderMode ValueDisplayStyle="Exact">Level</SliderMode>
-     <Level LowLimit="0" HighLimit="255" Value="255">
+     <Level LowLimit="0" HighLimit="255" Value="250">
       <Channel Fixture="8">4</Channel>
       <Channel Fixture="13">4</Channel>
       <Channel Fixture="26">4</Channel>
@@ -1193,12 +1193,20 @@
        <Input ID="1" Universe="2" Channel="137"/>
       </Reset>
       <Level LowLimit="0" HighLimit="255" Value="0">
-       <Channel Fixture="8">0</Channel>
        <Channel Fixture="9">0</Channel>
        <Channel Fixture="10">0</Channel>
        <Channel Fixture="11">0</Channel>
        <Channel Fixture="12">0</Channel>
-       <Channel Fixture="13">0</Channel>
+       <Channel Fixture="29">1</Channel>
+       <Channel Fixture="30">1</Channel>
+       <Channel Fixture="31">1</Channel>
+       <Channel Fixture="32">1</Channel>
+       <Channel Fixture="33">1</Channel>
+       <Channel Fixture="34">1</Channel>
+       <Channel Fixture="35">1</Channel>
+       <Channel Fixture="36">1</Channel>
+       <Channel Fixture="37">1</Channel>
+       <Channel Fixture="38">1</Channel>
       </Level>
      </Slider>
      <Slider Caption="Green" ID="55" WidgetStyle="Slider" InvertedAppearance="false">
@@ -1212,12 +1220,20 @@
        <Input ID="1" Universe="2" Channel="139"/>
       </Reset>
       <Level LowLimit="0" HighLimit="255" Value="0">
-       <Channel Fixture="8">1</Channel>
        <Channel Fixture="9">1</Channel>
        <Channel Fixture="10">1</Channel>
        <Channel Fixture="11">1</Channel>
        <Channel Fixture="12">1</Channel>
-       <Channel Fixture="13">1</Channel>
+       <Channel Fixture="29">2</Channel>
+       <Channel Fixture="30">2</Channel>
+       <Channel Fixture="31">2</Channel>
+       <Channel Fixture="32">2</Channel>
+       <Channel Fixture="33">2</Channel>
+       <Channel Fixture="34">2</Channel>
+       <Channel Fixture="35">2</Channel>
+       <Channel Fixture="36">2</Channel>
+       <Channel Fixture="37">2</Channel>
+       <Channel Fixture="38">2</Channel>
       </Level>
      </Slider>
      <Slider Caption="Blue" ID="56" WidgetStyle="Slider" InvertedAppearance="false">
@@ -1231,12 +1247,20 @@
        <Input ID="1" Universe="2" Channel="141"/>
       </Reset>
       <Level LowLimit="0" HighLimit="255" Value="0">
-       <Channel Fixture="8">2</Channel>
        <Channel Fixture="9">2</Channel>
        <Channel Fixture="10">2</Channel>
        <Channel Fixture="11">2</Channel>
        <Channel Fixture="12">2</Channel>
-       <Channel Fixture="13">2</Channel>
+       <Channel Fixture="29">3</Channel>
+       <Channel Fixture="30">3</Channel>
+       <Channel Fixture="31">3</Channel>
+       <Channel Fixture="32">3</Channel>
+       <Channel Fixture="33">3</Channel>
+       <Channel Fixture="34">3</Channel>
+       <Channel Fixture="35">3</Channel>
+       <Channel Fixture="36">3</Channel>
+       <Channel Fixture="37">3</Channel>
+       <Channel Fixture="38">3</Channel>
       </Level>
      </Slider>
     </Frame>
@@ -1266,6 +1290,10 @@
        <Channel Fixture="5">1</Channel>
        <Channel Fixture="6">1</Channel>
        <Channel Fixture="7">1</Channel>
+       <Channel Fixture="19">1</Channel>
+       <Channel Fixture="23">1</Channel>
+       <Channel Fixture="24">1</Channel>
+       <Channel Fixture="25">1</Channel>
       </Level>
      </Slider>
      <Slider Caption="Green" ID="59" WidgetStyle="Slider" InvertedAppearance="false">
@@ -1287,6 +1315,10 @@
        <Channel Fixture="5">2</Channel>
        <Channel Fixture="6">2</Channel>
        <Channel Fixture="7">2</Channel>
+       <Channel Fixture="19">2</Channel>
+       <Channel Fixture="23">2</Channel>
+       <Channel Fixture="24">2</Channel>
+       <Channel Fixture="25">2</Channel>
       </Level>
      </Slider>
      <Slider Caption="Blue" ID="60" WidgetStyle="Slider" InvertedAppearance="false">
@@ -1308,6 +1340,10 @@
        <Channel Fixture="5">3</Channel>
        <Channel Fixture="6">3</Channel>
        <Channel Fixture="7">3</Channel>
+       <Channel Fixture="19">3</Channel>
+       <Channel Fixture="23">3</Channel>
+       <Channel Fixture="24">3</Channel>
+       <Channel Fixture="25">3</Channel>
       </Level>
      </Slider>
     </Frame>
